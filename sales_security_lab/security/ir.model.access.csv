@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_lab_order_test,lab.order.test,model_lab_sale_order,,1,0,0,0
+access_lab_order_user,lab.order.user,model_lab_sale_order,group_lab_user,1,0,0,0
+access_lab_order_manager,lab.order.manager,model_lab_sale_order,group_lab_manager,1,1,1,0
+access_lab_order_admin,lab.order.admin,model_lab_sale_order,group_lab_admin,1,1,1,1
